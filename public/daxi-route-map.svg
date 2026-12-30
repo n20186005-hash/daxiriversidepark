@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="title desc">
+<title id="title">大溪河濱公園與老城五線散步圖</title>
+<desc id="desc">大漢溪左岸為河濱公園，大溪橋往右岸接中正公園及老城，往北可到月眉。下方依序列出各線三站。</desc>
+<rect width="640" height="900" rx="30" fill="#fff8e7"/>
+<g font-family="sans-serif" fill="#193f37" font-weight="bold">
+<text x="34" y="57" font-size="36">大溪河濱公園與老城</text>
+<text x="36" y="94" font-size="23">五線散步圖　／　桃園・大漢溪</text>
+<path d="M568 83V32l-12 21m12-21 12 21" fill="none" stroke="#193f37" stroke-width="4"/><text x="556" y="112" font-size="23">北</text>
+<path d="M190 480 Q150 361 218 288 T266 124" stroke="#a7dce4" stroke-width="90" fill="none"/>
+<path d="M190 472 Q150 361 218 288 T266 128" stroke="white" stroke-width="3" stroke-dasharray="30 19" fill="none"/>
+<path d="M27 164Q64 98 177 142L156 266Q25 291 27 164M339 130Q455 97 534 170L478 198L330 184" fill="#d5e4bb"/>
+<path d="M116 354L301 397" stroke="#825739" stroke-width="27"/><path d="M116 354L301 397" stroke="#fbe6bf" stroke-width="17"/>
+<g stroke-width="6" stroke-linecap="round" stroke-dasharray="8 12" fill="none">
+<path d="M390 445Q450 485 571 431" stroke="#9b4325"/>
+<path d="M319 397L413 313Q335 242 359 160" stroke="#236748"/>
+<path d="M96 225Q60 276 116 354L319 397" stroke="#155e91"/>
+<path d="M52 222Q89 127 157 226Z" stroke="#834d8c"/>
+<path d="M544 375L436 309L520 212" stroke="#865b05"/>
+</g>
+<g font-size="23" paint-order="stroke" stroke="#fff8e7" stroke-width="6">
+<text x="28" y="160">左岸・親子</text><text x="35" y="219">河濱公園</text>
+<text x="164" y="294" transform="rotate(-55 164 294)">大漢溪</text>
+<text x="30" y="400">大溪橋</text><text x="318" y="148">月眉濕地</text><text x="462" y="205">李騰芳古宅</text>
+<text x="396" y="296">大溪老街</text><text x="272" y="386">中正公園</text><text x="505" y="368">壹號館</text>
+<text x="357" y="439">普濟路・木博館</text><text x="29" y="452">河景</text></g>
+<g transform="translate(0 525)" font-size="23">
+<text x="25" fill="#9b4325">A 人文</text>
+<path d="M131 -8H591" stroke="#9b4325" stroke-width="4" stroke-dasharray="8 8"/>
+<circle cx="196" cy="-8" r="9" fill="#9b4325"/><text x="196" y="25" text-anchor="middle" font-size="21">大溪歷史館</text><circle cx="362" cy="-8" r="9" fill="#9b4325"/><text x="362" y="25" text-anchor="middle" font-size="21">武德殿</text><circle cx="528" cy="-8" r="9" fill="#9b4325"/><text x="528" y="25" text-anchor="middle" font-size="21">大溪公會堂</text>
+</g>
+<g transform="translate(0 595)" font-size="23">
+<text x="25" fill="#236748">B 生態</text>
+<path d="M131 -8H591" stroke="#236748" stroke-width="4" stroke-dasharray="8 8"/>
+<circle cx="196" cy="-8" r="9" fill="#236748"/><text x="196" y="25" text-anchor="middle" font-size="21">中正公園</text><circle cx="362" cy="-8" r="9" fill="#236748"/><text x="362" y="25" text-anchor="middle" font-size="21">大溪老街</text><circle cx="528" cy="-8" r="9" fill="#236748"/><text x="528" y="25" text-anchor="middle" font-size="21">月眉人工濕地</text>
+</g>
+<g transform="translate(0 665)" font-size="23">
+<text x="25" fill="#155e91">C 河景</text>
+<path d="M131 -8H591" stroke="#155e91" stroke-width="4" stroke-dasharray="8 8"/>
+<circle cx="196" cy="-8" r="9" fill="#155e91"/><text x="196" y="25" text-anchor="middle" font-size="21">大溪河濱公園</text><circle cx="362" cy="-8" r="9" fill="#155e91"/><text x="362" y="25" text-anchor="middle" font-size="21">大溪橋</text><circle cx="528" cy="-8" r="9" fill="#155e91"/><text x="528" y="25" text-anchor="middle" font-size="21">中正公園</text>
+</g>
+<g transform="translate(0 735)" font-size="23">
+<text x="25" fill="#834d8c">D 親子</text>
+<path d="M131 -8H591" stroke="#834d8c" stroke-width="4" stroke-dasharray="8 8"/>
+<circle cx="196" cy="-8" r="9" fill="#834d8c"/><text x="196" y="25" text-anchor="middle" font-size="21">海盜船遊戲場</text><circle cx="362" cy="-8" r="9" fill="#834d8c"/><text x="362" y="25" text-anchor="middle" font-size="21">音樂牆板</text><circle cx="528" cy="-8" r="9" fill="#834d8c"/><text x="528" y="25" text-anchor="middle" font-size="21">野餐草地</text>
+</g>
+<g transform="translate(0 805)" font-size="23">
+<text x="25" fill="#865b05">E 鄉野</text>
+<path d="M131 -8H591" stroke="#865b05" stroke-width="4" stroke-dasharray="8 8"/>
+<circle cx="196" cy="-8" r="9" fill="#865b05"/><text x="196" y="25" text-anchor="middle" font-size="21">壹號館</text><circle cx="362" cy="-8" r="9" fill="#865b05"/><text x="362" y="25" text-anchor="middle" font-size="21">大溪老街</text><circle cx="528" cy="-8" r="9" fill="#865b05"/><text x="528" y="25" text-anchor="middle" font-size="21">李騰芳古宅</text>
+</g>
+<text x="26" y="883" font-size="21">由左至右讀站序　・　分區示意，非等比例導航</text>
+</g></svg>

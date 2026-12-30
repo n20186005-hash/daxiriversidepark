@@ -89,6 +89,10 @@ self.addEventListener('fetch', (event) => {
         } catch (error) {
           const cached = await caches.match(request);
           if (cached) return cached;
+          // Keep the map's own cached response, but never substitute the home page.
+          if (['/daxi-route-map', '/daxi-route-map/', '/daxi-route-map.html', '/daxi-route-map/index.html'].includes(url.pathname)) {
+            throw error;
+          }
           const fallback = await caches.match('/');
           if (fallback) return fallback;
           throw error;

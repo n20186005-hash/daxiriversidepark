@@ -1,0 +1,283 @@
+---
+export const prerender = true;
+const title = '大溪河濱公園旅遊地圖｜老街、木博館與月眉五條散步路線';
+const description = '從大溪總站或河濱公園出發，選一條適合今天的散步路線。打開五線地圖，對照每站停留、步行時間與回程安排，先查開館日再出發。';
+const canonical = 'https://daxiriversidepark.com/daxi-route-map';
+// Each stop lists the place, local guide, preferred time, minutes, approach and activity.
+const routes = [
+  [
+    "A",
+    "人文",
+    "從宿舍走進公會堂",
+    "#9b4325",
+    "約 3–4 小時",
+    "喜歡老屋的人，沿普濟路找三種不同的門面。",
+    "散客可自行入館。想聽導覽再查木博館預約辦法。留半小時走回總站，另留半小時吃點心。",
+    [
+      [
+        "大溪歷史館",
+        "daxi-history-hall",
+        "上午開館後",
+        "35–45",
+        "大溪總站下車，步行至普濟路 23 號，抓 5–15 分鐘。",
+        "先數一數牆上的門牌，再看屋內打通後的格局。"
+      ],
+      [
+        "武德殿",
+        "wude-hall",
+        "上午",
+        "30–40",
+        "沿普濟路往 33-3 號走，留 5–10 分鐘。",
+        "退到院子裡看屋簷的跨度，想像練劍需要多大的空間。"
+      ],
+      [
+        "大溪公會堂",
+        "daxi-guild-hall",
+        "近午",
+        "20–35",
+        "步行往中正公園一帶，留 5–10 分鐘。",
+        "找找紅磚間的淺色飾帶，再和前兩棟木造建築比較。"
+      ]
+    ]
+  ],
+  [
+    "B",
+    "生態",
+    "從樹冠走到水草邊",
+    "#236748",
+    "約 4–5.5 小時",
+    "給愛看植物、能走坡道的人。先從河階上辨認河道，再下到月眉看水生植物。",
+    "自備望遠鏡即可，不必訂團。留 60–80 分鐘爬坡回總站，另留 40 分鐘用餐。雨後石板濕滑，改走老城。",
+    [
+      [
+        "中正公園",
+        "zhongzheng-park",
+        "清早",
+        "20–30",
+        "從大溪總站沿中正路步行，抓 10–20 分鐘。",
+        "先在樹蔭下聽鳥聲，再從高處看河灘與樹林的分界。"
+      ],
+      [
+        "大溪老街",
+        "daxi-old-street",
+        "早上",
+        "15–25",
+        "經普濟路步行至和平路，留 5–15 分鐘。",
+        "在這裡補水、找洗手間，確認往月眉方向的下坡入口。"
+      ],
+      [
+        "月眉人工濕地",
+        "yuemei-wetland",
+        "上午",
+        "45–60",
+        "由迷宮巷往月眉停車場方向下行，循河岸步行約 30–45 分鐘。",
+        "站在步道上比較開闊水面和草叢旁的倒影，別靠近鳥巢。"
+      ]
+    ]
+  ],
+  [
+    "C",
+    "河景",
+    "從左岸看橋，再上河階看溪",
+    "#155e91",
+    "約 3–4.5 小時",
+    "想拍大漢溪全景，選這條跨岸線。大溪在內陸，沿途看的是河灘與河階。",
+    "沿途可自行散步。留 45–65 分鐘原路回停車處，另留半小時休息。電梯停駛又不便爬坡，就在橋上折返。",
+    [
+      [
+        "大溪河濱公園",
+        "/directions",
+        "午後稍涼時",
+        "20–30",
+        "從河濱公園停車處步行進園，留 5–10 分鐘。",
+        "先在左岸找一段能看見對岸高地的開闊視野。"
+      ],
+      [
+        "大溪橋",
+        "daxi-bridge",
+        "下午",
+        "20–30",
+        "沿左岸開放通道往瑞安路側橋頭，步行留 20–35 分鐘。",
+        "步行過橋，從橋拱間取景，保持通道暢通。"
+      ],
+      [
+        "中正公園",
+        "zhongzheng-park",
+        "日落前",
+        "25–40",
+        "過橋後沿河濱步道找景觀電梯，含候梯抓 10–25 分鐘。",
+        "回頭看剛走過的橋面，拍到河道轉彎就趁天亮下山。"
+      ]
+    ]
+  ],
+  [
+    "D",
+    "親子",
+    "在左岸玩一個上午",
+    "#834d8c",
+    "約 2–3 小時",
+    "帶幼兒或推車就留在河濱公園。三站都在園內，隨時能回車上拿替換衣物。",
+    "遊具無須預訂，依現場年齡標示使用。留 30–45 分鐘洗手、上廁所和回車。若遊具曝曬發燙，先找樹蔭休息。",
+    [
+      [
+        "海盜船遊戲場",
+        "/facilities",
+        "早上較涼時",
+        "25–40",
+        "由公園入口循遊戲場指標步行，留 5–10 分鐘。",
+        "先約好集合點，成人在攀爬區旁照看。"
+      ],
+      [
+        "音樂牆板",
+        "/facilities",
+        "上午",
+        "10–20",
+        "在共融遊戲區內步行換場，留 2–5 分鐘。",
+        "輪流敲一小段節奏，讓孩子用耳朵找出不同聲音。"
+      ],
+      [
+        "野餐草地",
+        "/facilities",
+        "近午前",
+        "30–45",
+        "離開遊具區走到草地，留 5–10 分鐘。",
+        "避開單車動線鋪墊子，午睡前收好餐盒離園。"
+      ]
+    ]
+  ],
+  [
+    "E",
+    "鄉野",
+    "沿街屋走進月眉田間",
+    "#865b05",
+    "約 4–5.5 小時",
+    "想比較街屋和農宅的人，從老城一路走到月眉路。田間少遮蔭，炎熱天氣可先搭車到古宅，倒著走。",
+    "古宅一般參觀免費。想參加體驗課，先查館方活動和名額。留 45–60 分鐘步行回總站，另留 30 分鐘候車。",
+    [
+      [
+        "壹號館",
+        "wood-museum-hall-one",
+        "上午開館後",
+        "20–30",
+        "大溪總站出發，沿中正路步行到 68 號，留 5–15 分鐘。",
+        "先看架高的房子，順手取一份老城導覽圖。"
+      ],
+      [
+        "大溪老街",
+        "daxi-old-street",
+        "午餐前後",
+        "50–70",
+        "從中正路步行到和平路街區，留 5–15 分鐘。",
+        "看店面如何接著騎樓，在這一站吃午餐、裝好飲水。"
+      ],
+      [
+        "李騰芳古宅",
+        "lee-teng-fang-house",
+        "午後開館時",
+        "45–60",
+        "由老街往月眉路 198 巷步行約 30–45 分鐘。窄路靠邊走，勿穿越農田。",
+        "從公共道路觀察田地與宅院的距離，入內再看門樓和院落。"
+      ]
+    ]
+  ]
+] as const;
+const faq = [
+  ['只有兩小時，能過橋再逛老街嗎？','從左岸出發建議留在園內走親子線。若已在大溪總站，改挑普濟路兩館，回程比較從容。'],
+  ['不開車怎麼走到月眉？','搭公車到大溪總站，從老街往濕地或古宅二選一。去濕地要下坡，回程留體力走上河階。'],
+  ['帶推車可以走河景線嗎？','先查景觀電梯是否運轉，橋頭和上下坡路段也要確認通行狀況。無法確認時選左岸遊戲區，省去跨河和爬坡。'],
+  ['週一還值得去大溪嗎？','木博館通常週一休館，連假另查公告。天氣穩定時選河景線或生態線，店家各有休息日，先備點心。'],
+] as const;
+const schema = { '@context':'https://schema.org', '@type':'FAQPage', mainEntity:faq.map(([name,text])=>({ '@type':'Question', name, acceptedAnswer:{ '@type':'Answer',text } })) };
+---
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>{title}</title>
+    <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+    <template id="adsense-verification" set:html={'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script>'}></template>
+  <meta name="description" content={description}/>
+  <link rel="canonical" href={canonical}/>
+  <link rel="alternate" hreflang="zh-Hant-TW" href={canonical}/>
+  <link rel="alternate" hreflang="x-default" href={canonical}/>
+  <link rel="icon" href="/favicon.svg"/>
+  <meta property="og:title" content={title}/>
+  <meta property="og:description" content={description}/>
+  <meta property="og:url" content={canonical}/>
+  <meta property="og:type" content="article"/>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+</head>
+<body>
+<main>
+  <nav aria-label="所在位置"><a href="/">大溪河濱公園</a>　／　<a href="/nearby">附近景點</a></nav>
+  <header>
+    <div>
+      <p>桃園・大溪　／　步行半日遊</p>
+      <h1>大溪河濱公園與老城<br/>五線散步圖</h1>
+      <p>先決定從哪一岸出發。車停左岸，帶孩子玩就選親子線，想看對岸風景再走大溪橋。搭車到大溪總站，沿普濟路看老屋最省腳力。還有半天，就從老街下坡看濕地，或走月眉路看古宅。</p>
+      <nav aria-label="依主題選路">{routes.map(([code,theme,,color,time])=>
+        <a href={'#route-'+code} style={{color}}><strong>{code}　{theme}</strong><span>{time}</span></a>)}</nav>
+      <p>各線獨立選走。時間從大溪當地起算，含休息與回程預留，不含往返外縣市車程。步行為規劃估算，假日排隊另加時間。</p>
+    </div>
+    <a href="/daxi-route-map.svg"><img src="/daxi-route-map.svg" width="640" height="900" alt="左岸河濱公園經大溪橋到右岸老城，往北延伸至月眉。點開放大五線站序圖。"/></a>
+  </header>
+  {routes.map(([code,theme,name,color,time,intro,back,stops])=>
+    <section id={'route-'+code} style={{'--ink':color}}>
+      <strong>{code}　{theme}線　／　{time}</strong>
+      <h2>{name}</h2>
+      <p>{intro}</p>
+      <ol>{stops.map(([place,path,when,stay,walk,look],i)=>
+        <li>
+          <h3>{i+1}　<a href={path.startsWith('/') ? path : '/attractions/'+path}>{place}</a></h3>
+          <small>{when}・停留 {stay} 分鐘</small>
+          <p>{walk}{look}</p>
+          <small>{path==='daxi-old-street' ? '街區自由走逛，餐飲自費' : (code==='A'||code==='E') ? '一般參觀免票，先查開館日' : '公共區免票，自行走訪免預約'}</small>
+        </li>)}</ol>
+      <p><b>回程與預約　</b>{back}</p>
+      {code==='A' && (
+        <aside aria-label="台北出發的付費一日遊">
+          <h3>從台北出發，也想逛鶯歌？</h3>
+          <p>想省去兩地轉車的時間，可選 Klook 的大溪、鶯歌一日遊。從台北車站出發，依序走訪大溪老茶廠、大溪老街、大溪木藝生態博物館、鶯歌陶瓷博物館與鶯歌老街。</p>
+          <p>這是另一套全天行程，未必走完上面三館，也不保證停靠大溪河濱公園。河濱公園可免費自行遊覽。預訂前請核對所選方案的交通、導覽費用及當日開放館舍。</p>
+          <p id="tour-disclosure">合作連結｜點擊下方按鈕會離開本站，經 Klook 合作平台轉往行程頁。Klook 可收到你的 IP 位址、瀏覽器資訊及連結中的合作夥伴與廣告代碼，用於辨識推薦來源。若你完成預訂，本站可能獲得佣金。詳見<a href="https://www.klook.com/zh-TW/policy/" rel="noopener noreferrer">Klook 隱私政策</a>。</p>
+          <a class="tour" href={'https://affiliate.klook.com/redirect?aid=151283&aff_adid=1723464&k_site=https%3A%2F%2Fwww.klook.com%2Fen-GB%2Factivity%2F87577-daxi-and-yingge-1-day-tour-from-taipei%2F'} rel="sponsored noopener noreferrer" aria-describedby="tour-disclosure">到 Klook 查看大溪、鶯歌一日遊（英文）</a>
+        </aside>
+      )}
+    </section>)}
+  <section>
+    <h2>出門前先查三件事</h2>
+    <p><b>公車和開館日。</b>先查<a href="https://wem.tycg.gov.tw/cp.aspx?n=15025&amp;s=2635">木博館交通指南</a>的老城與古宅兩組下車點，再核對<a href="https://wem.tycg.gov.tw/cp.aspx?n=9659">館舍開放資訊</a>。前往左岸另看<a href="/directions">河濱公園入口</a>及<a href="/parking">停車指南</a>。</p>
+    <p><b>河岸狀況。</b>夏季戶外行程選清晨，遇大雨、溪水上漲或封路就取消河岸行程。先查<a href="https://travel.tycg.gov.tw/zh-tw/travel/attraction/598">河濱公園</a>、<a href="https://travel.tycg.gov.tw/zh-tw/travel/attraction/1003">大溪橋</a>與<a href="https://travel.tycg.gov.tw/zh-tw/travel/attraction/395">中正公園景觀電梯</a>。生態線可對照<a href="https://tlc.tyc.edu.tw/%E8%AE%80%E6%A1%83%E5%9C%92-%E8%B5%B0%E8%AE%80%E6%A1%83%E5%9C%92/%E8%AE%80%E6%A1%83%E5%9C%92-%E8%B5%B0%E8%AE%80%E6%A1%83%E5%9C%92-%E6%95%99%E6%9D%90%E5%B0%88%E5%8D%80/%E8%B5%B0%E8%AE%80%E5%A4%A7%E6%BA%AA-%E6%B2%B3%E9%9A%8E%E5%B0%8F%E9%8E%AE%E3%80%81%E6%B0%B4%E5%B2%B8%E6%8E%A2%E7%A5%95/">桃園在地課程的月眉步行說明</a>。</p>
+    <p><b>隨身物品。</b>公車備交通卡，小吃帶零錢，刷卡先詢問。把回程站牌和地圖存到手機，確認漫遊或行動網路。海外旅客先核對入境要求、護照及保險備份，確認充電器與插頭適用。拍攝住家先徵得同意。<a href="https://admin.taiwan.net.tw/swcoastnsa-en/serviceswcoasten/Articles?a=20628">緊急電話</a>為報警 110、消防救護 119。</p>
+  </section>
+  <section><h2>大溪散步常見問題</h2>
+    {faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+  </section>
+  <footer><a href="/nearby">回到周邊十二處景點</a>　·　<a href="/sources">資料來源</a>　·　<a href="/privacy-policy">隱私政策</a>　·　<a href="/cookie-settings">Cookie 設定</a></footer>
+</main>
+</body>
+</html>
+<style>
+  body{margin:0;background:#faf8ef;color:#193e35;font:1rem/1.85 system-ui,sans-serif}
+  main{width:min(68rem,90%);margin:auto;padding:2rem 0;overflow-wrap:anywhere}
+  a{color:inherit;text-underline-offset:.25em}
+  a:focus-visible,summary:focus-visible{outline:3px solid #ad5412;outline-offset:3px}
+  header,ol{display:grid;gap:1rem;align-items:start}
+  header{margin:2rem 0;align-items:center}
+  header nav a{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;min-height:48px;border-bottom:1px solid #ccd6c9;text-decoration:none}
+  header nav a:hover{background:white}
+  h1,h2,h3{line-height:1.35;margin:.65em 0}
+  h1{font-size:clamp(1.7rem,4vw,3.2rem)}
+  img{display:block;width:100%;height:auto;border-radius:1rem}
+  section{padding:2rem 0;border-top:3px solid var(--ink,#193e35)}
+  section strong,h3{color:var(--ink,#193e35)}
+  ol{padding:0;list-style:none;align-items:stretch}
+  li{padding:1.2rem;background:white;border-radius:1rem}
+  small{font-size:.92rem;color:#486156}
+  summary{cursor:pointer;font-weight:bold;padding:.8rem 0}
+  aside{background:#fff;padding:clamp(.9rem,3vw,1.6rem);border-radius:1rem}
+  .tour{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:64px;padding:.65rem 1rem;border-radius:.75rem;background:#154c3d;color:#fff;font-weight:700;text-align:center;line-height:1.45;text-decoration:none}
+  .tour:hover,.tour:focus-visible{background:#092f25;text-decoration:underline}
+  @media(min-width:50rem){header{grid-template-columns:1fr 1fr;gap:3rem}ol{grid-template-columns:repeat(3,1fr)}}
+</style>
