@@ -75,11 +75,10 @@ export const sources = [
     linkLabel: '查看資料開放宣告',
   },
   {
-    label: '天氣與氣象警報',
-    detail:
-      '天氣預報資料來自 Open-Meteo 開放資料（CC BY 4.0）；氣象警報來自中央氣象署開放資料平臺。天氣資訊僅供行前參考，實際狀況以中央氣象署最新發布與現場公告為準。',
-    url: 'https://opendata.cwa.gov.tw/',
-    linkLabel: '前往中央氣象署開放資料平臺',
+    label: '桃園市天氣預報',
+    detail: '本站提供中央氣象署的預報連結。出發前請查閱最新預報與現場公告。',
+    url: 'https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=68000',
+    linkLabel: '查看中央氣象署桃園市預報',
   },
 ] as const;
 

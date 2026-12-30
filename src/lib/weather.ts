@@ -1,23 +1,6 @@
-import { site } from '../data/site';
-
 /** 前端與伺服器共用的天氣圖示種類，對應 `Icon.astro` 的圖示名稱。 */
 export type WeatherKind = 'sun' | 'moon' | 'cloud-sun' | 'cloud' | 'fog' | 'rain' | 'thunder' | 'snow';
 
-export const WEATHER_SOURCE = {
-  name: 'Open-Meteo',
-  url: 'https://open-meteo.com/',
-  license: 'CC BY 4.0',
-  note: '數值天氣預報來自 Open-Meteo 開放資料，依 CC BY 4.0 授權標示來源。',
-} as const;
-
-export const ALERT_SOURCE = {
-  name: '中央氣象署開放資料平臺',
-  url: 'https://opendata.cwa.gov.tw/',
-  note: '氣象警特報來自中央氣象署開放資料平臺，需設定 CWA_API_KEY 才會顯示。',
-} as const;
-
-const FORECAST_ENDPOINT = 'https://api.open-meteo.com/v1/forecast';
-const ALERT_ENDPOINT = 'https://opendata.cwa.gov.tw/api/v1/rest/datastore/W-C0033-002';
 const TAIPEI_OFFSET_MS = 8 * 60 * 60 * 1000;
 const WEEKDAY_LABELS = ['週日', '週一', '週二', '週三', '週四', '週五', '週六'] as const;
 
@@ -164,18 +147,6 @@ interface OpenMeteoResponse {
   };
 }
 
-interface CwaResponse {
-  records?: {
-    location?: {
-      hazardConditions?: {
-        hazards?: {
-          info?: { phenomena?: string; significance?: string };
-        }[];
-      };
-    }[];
-  };
-}
-
 const asNumber = (value: unknown, fallback = 0): number =>
   typeof value === 'number' && Number.isFinite(value) ? value : fallback;
 
@@ -264,63 +235,4 @@ export const normalizeWeather = (payload: OpenMeteoResponse): WeatherSnapshot =>
     today: days[0] as WeatherDay,
     days,
   };
-};
-
-export const fetchWeather = async (signal?: AbortSignal): Promise<WeatherSnapshot> => {
-  const url = new URL(FORECAST_ENDPOINT);
-  url.search = new URLSearchParams({
-    latitude: site.coordinates.lat.toFixed(4),
-    longitude: site.coordinates.lng.toFixed(4),
-    timezone: 'Asia/Taipei',
-    forecast_days: '7',
-    wind_speed_unit: 'kmh',
-    current:
-      'temperature_2m,relative_humidity_2m,apparent_temperature,is_day,weather_code,wind_speed_10m,wind_gusts_10m',
-    daily:
-      'weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,uv_index_max,wind_speed_10m_max,wind_gusts_10m_max,sunrise,sunset',
-  }).toString();
-
-  const response = await fetch(url, {
-    signal: signal ?? AbortSignal.timeout(6000),
-    headers: { accept: 'application/json' },
-  });
-  if (!response.ok) throw new Error(`天氣服務回應異常：${response.status}`);
-
-  return normalizeWeather((await response.json()) as OpenMeteoResponse);
-};
-
-/**
- * 取得中央氣象署天氣警特報標題。
- * 未設定 API 金鑰或上游異常時一律回傳空陣列，確保前端只是「沒有警報」而非整塊壞掉。
- */
-export const fetchOfficialAlerts = async (apiKey: string, signal?: AbortSignal): Promise<string[]> => {
-  if (!apiKey.trim()) return [];
-  try {
-    const url = new URL(ALERT_ENDPOINT);
-    url.search = new URLSearchParams({
-      Authorization: apiKey.trim(),
-      format: 'JSON',
-      locationName: site.state,
-    }).toString();
-
-    const response = await fetch(url, {
-      signal: signal ?? AbortSignal.timeout(5000),
-      headers: { accept: 'application/json' },
-    });
-    if (!response.ok) return [];
-
-    const payload = (await response.json()) as CwaResponse;
-    const hazards = payload.records?.location?.[0]?.hazardConditions?.hazards ?? [];
-    const titles = hazards
-      .map((hazard) => {
-        const phenomena = hazard.info?.phenomena?.trim() ?? '';
-        const significance = hazard.info?.significance?.trim() ?? '';
-        return `${phenomena}${significance}`.trim();
-      })
-      .filter((title) => title.length > 0);
-
-    return [...new Set(titles)];
-  } catch {
-    return [];
-  }
 };

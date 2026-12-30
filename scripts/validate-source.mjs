@@ -175,20 +175,21 @@ for (const [file, content] of visibleFiles) {
 if (!indexSource.includes('export const prerender = true')) problems.push('首頁未設定為靜態預渲染');
 if (!allSource.includes('export const prerender = false')) problems.push('未找到 Worker 動態端點');
 
-// 天氣模組：資料層須指向官方開放資料來源，端點須為動態，UI 須具備建議與 7 日預報區塊。
-const weatherSource = contents.get(join(root, 'src/lib/weather.ts')) ?? '';
-if (!weatherSource.includes('https://api.open-meteo.com')) problems.push('天氣資料層未指向 Open-Meteo 開放資料來源');
-if (!weatherSource.includes('https://opendata.cwa.gov.tw')) problems.push('天氣資料層未標示中央氣象署警報來源');
-
+// 天氣僅提供中央氣象署一般預報連結。
 const weatherAdvice = contents.get(join(root, 'src/lib/weather-advice.ts')) ?? '';
 if (!weatherAdvice.includes('export const buildAdvice')) problems.push('天氣建議引擎未匯出 buildAdvice');
 if (!weatherAdvice.includes('export type Terrain')) problems.push('天氣建議引擎未定義景點環境別型別');
 
 const weatherComponent = contents.get(join(root, 'src/components/Weather.astro')) ?? '';
-for (const marker of ['data-weather-risk-card', 'data-weather-day-template', 'data-advice-card']) {
-  if (!weatherComponent.includes(marker)) problems.push(`天氣模組缺少區塊：${marker}`);
+const weatherEndpoint = contents.get(join(root, 'src/pages/api/weather.json.ts')) ?? '';
+if (!weatherComponent.includes('href="https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=68000"') || !weatherComponent.includes('id="weather"')) {
+  problems.push('缺少天氣區塊或中央氣象署桃園市預報連結');
 }
-notes.push('已確認天氣模組（即時觀測、建議引擎、風險提醒、7 日預報）');
+if (weatherComponent.includes('<script') || !weatherEndpoint.includes('status: 410') ||
+    weatherEndpoint.includes('fetch(') || allSource.includes('api.open-meteo.com')) {
+  problems.push('天氣功能仍可能發送自動請求或舊端點未停用');
+}
+notes.push('已檢查官方預報連結及舊天氣端點');
 
 // SEO：品牌標題、地標結構化資料、主題區塊與轉址守衛。
 const siteSource = contents.get(join(root, 'src/data/site.ts')) ?? '';
